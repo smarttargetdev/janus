@@ -1,0 +1,10 @@
+# Cobre padrões comuns entre os três subprojetos (cada um também tem o seu
+# .gitignore mais específico em agent/, api/ e frontend/).
+
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+.env
+.env.local
